@@ -134,6 +134,9 @@ permalink: /about/
         <a href="https://www.origamiworks.org/" target="_blank" rel="noopener" aria-label="Origami Works Foundation (opens in new tab)">
           <img src="{{ '/assets/logos/partner_owf_logo.avif' | relative_url }}" alt="Origami Works Foundation - visit the Origami Works Foundation website">
         </a>
+        <a href="https://rldfoundation.org/" target="_blank" rel="noopener" aria-label="The Richard L. Duchossois Foundation (opens in new tab)">
+          <img src="{{ '/assets/logos/partner_RLD_Logo_Yellow_WhiteCopy.png' | relative_url }}" alt="The Richard L. Duchossois Foundation - visit The Richard L. Duchossois Foundation website">
+        </a>
       </div>
     </div>
   </section>
