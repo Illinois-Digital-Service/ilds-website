@@ -1192,7 +1192,7 @@ main {
 /* Funders Section */
 .funders-section {
   background-color: var(--green);
-  padding: 5rem 0;
+  padding: 10rem 0;
 }
 
 .funders-section .label {
@@ -1212,6 +1212,7 @@ main {
 
 .funders-grid img {
   max-height: 12rem;
+  max-width: 100%;
   width: auto;
 }
 
@@ -1692,7 +1693,8 @@ main {
 
   .funders-grid {
     flex-direction: row;
-    gap: 10rem;
+    flex-wrap: wrap;
+    gap: 8rem 10rem;
   }
 
   .connect-government .container {
