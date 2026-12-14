@@ -1415,9 +1415,17 @@ main {
 
 .impact-intro .lead {
   font-size: 3rem;
-  font-weight: 700;
+  font-weight: 500;
+  line-height: 1.45;
   color: var(--green);
   text-align: center;
+  max-width: 125rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.impact-intro .lead + .lead {
+  margin-top: 2.5rem;
 }
 
 .impact-toc {

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: DRAFT 2026 Impact | Illinois Digital Service
+title: 2026 Impact Report | Illinois Digital Service
 permalink: /preview-impact/
 noindex: true
 ---
@@ -24,7 +24,7 @@ noindex: true
 <div id="impact-content" hidden>
 <div class="page-impact">
   {% include page-heading.html
-    title="DRAFT: 2026 Impact"
+    title="DRAFT: 2026 Impact Report"
     show_logo=true
     bg_image="/assets/images/background_images/prairie.jpg"
     bg_position="center"
@@ -34,13 +34,15 @@ noindex: true
   <section class="impact-intro">
     <div class="container">
       <h2 class="label">2026</h2>
-      <p class="lead">Here's what we've worked on with Illinois public agencies this year, and what's changed for the people they serve.</p>
+      <p class="lead">Public services are about big questions. Is there enough affordable housing in your city or town for neighbors and newcomers? When a worker has their wages stolen or is denied a meal break, can they get clear information about their rights?</p>
+      <p class="lead">Public services should get people what they need with less friction, in the moments they need it most. Public services should be easy for all to use.</p>
+      <p class="lead">Here is what Illinois Digital Service worked on in 2026 to move those ideals forward, and what's changed as a result.</p>
       <nav class="impact-toc" aria-label="On this page">
         <p class="label">JUMP TO</p>
         <ul>
-          <li><a href="#labor"><span class="impact-toc-title">Labor</span> <span class="impact-toc-desc">Making workers’ rights easier to understand</span></a></li>
+          <li><a href="#labor"><span class="impact-toc-title">Labor</span> <span class="impact-toc-desc">Making workplace rights easier to understand</span></a></li>
           <li><a href="#housing"><span class="impact-toc-title">Housing</span> <span class="impact-toc-desc">Making affordable housing faster to build</span></a></li>
-          <li><a href="#building-the-field"><span class="impact-toc-title">Building the field</span> <span class="impact-toc-desc">Making civic tech stronger across Illinois</span></a></li>
+          <li><a href="#building-the-field"><span class="impact-toc-title">Building the field</span> <span class="impact-toc-desc">Investing in the next generation</span></a></li>
         </ul>
       </nav>
     </div>
