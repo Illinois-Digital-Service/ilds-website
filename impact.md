@@ -37,7 +37,7 @@ noindex: true
       <p class="lead">Public services are about big questions. Is there enough affordable housing in your city or town for neighbors and newcomers? When a worker has their wages stolen, can they get clear information about their rights?</p>
       <p class="lead">Public services should get people what they need with less friction, in the moments they need it most. Here is what Illinois Digital Service worked on in 2026 to move that ideal forward, and what's changed as a result.</p>
       <nav class="impact-toc" aria-label="On this page">
-        <p class="label">JUMP TO</p>
+        <p class="label">JUMP TO:</p>
         <ul>
           <li><a href="#labor"><span class="impact-toc-title">Labor</span> <span class="impact-toc-desc">Making workplace rights easier to understand</span></a></li>
           <li><a href="#housing"><span class="impact-toc-title">Housing</span> <span class="impact-toc-desc">Making affordable housing faster to build</span></a></li>
