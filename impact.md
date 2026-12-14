@@ -34,9 +34,8 @@ noindex: true
   <section class="impact-intro">
     <div class="container">
       <h2 class="label">2026</h2>
-      <p class="lead">Public services are about big questions. Is there enough affordable housing in your city or town for neighbors and newcomers? When a worker has their wages stolen or is denied a meal break, can they get clear information about their rights?</p>
-      <p class="lead">Public services should get people what they need with less friction, in the moments they need it most. Public services should be easy for all to use.</p>
-      <p class="lead">Here is what Illinois Digital Service worked on in 2026 to move those ideals forward, and what's changed as a result.</p>
+      <p class="lead">Public services are about big questions. Is there enough affordable housing in your city or town for neighbors and newcomers? When a worker has their wages stolen, can they get clear information about their rights?</p>
+      <p class="lead">Public services should get people what they need with less friction, in the moments they need it most. Here is what Illinois Digital Service worked on in 2026 to move that ideal forward, and what's changed as a result.</p>
       <nav class="impact-toc" aria-label="On this page">
         <p class="label">JUMP TO</p>
         <ul>
