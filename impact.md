@@ -214,30 +214,13 @@ noindex: true
     </div>
   </section>
 
-  <section class="impact-stats-section">
+  <section class="impact-connect-section" id="get-in-touch">
     <div class="container">
-      <h2 class="impact-stats-heading"><span class="label">2026</span> By the numbers</h2>
-      <ul class="impact-stats" aria-label="2026 highlights">
-        <li class="impact-stat impact-stat-1">
-          <span class="impact-stat-number impact-stat-number-pair">
-            <span>12th <span aria-hidden="true">→</span><span class="visually-hidden">to</span> 6th<span class="visually-hidden">,</span></span>
-            <span>9th <span aria-hidden="true">→</span><span class="visually-hidden">to</span> 6th</span>
-          </span>
-          <span class="impact-stat-text">Simplified, easier-to-read content on key Department of Labor web pages, lowering grade reading levels</span>
-        </li>
-        <li class="impact-stat impact-stat-2">
-          <span class="impact-stat-number">11</span>
-          <span class="impact-stat-text">User research interviews with people who build and review affordable housing developments in Chicago</span>
-        </li>
-        <li class="impact-stat impact-stat-3">
-          <span class="impact-stat-number">7</span>
-          <span class="impact-stat-text">Posts on civic technology published on our Illinotes blog</span>
-        </li>
-        <li class="impact-stat impact-stat-4">
-          <span class="impact-stat-number">17</span>
-          <span class="impact-stat-text">Usability tests with workers for Department of Labor web redesign</span>
-        </li>
-      </ul>
+      <h2 class="impact-connect-heading">Get in touch</h2>
+      <p class="impact-connect-text">Want to partner with us, or have a question about our work?</p>
+      <a href="{{ '/connect/' | relative_url }}" class="impact-connect-button">Contact us</a>
+      <p class="impact-connect-text impact-connect-email">You can always float us a note at <a href="mailto:hello@illinoisdigitalservice.org" class="cta-email">hello@illinoisdigitalservice.org</a>.</p>
+      <img src="{{ '/assets/images/illustrations/boat.png' | relative_url }}" alt="" class="impact-connect-illustration" loading="lazy">
     </div>
   </section>
 </div>

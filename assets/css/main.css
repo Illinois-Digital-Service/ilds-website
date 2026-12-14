@@ -1383,7 +1383,7 @@ main {
 
 /* Impact Page */
 .impact-intro,
-.impact-stats-section,
+.impact-connect-section,
 .impact-project {
   background-color: var(--cream);
   padding: 10rem 0;
@@ -1481,81 +1481,76 @@ main {
   scroll-margin-top: 13rem;
 }
 
-.impact-stats-section {
-  position: relative;
+.impact-connect-section {
   background-color: var(--yellow-1);
   border-top: 3px solid var(--black);
   border-bottom: 3px solid var(--black);
+  text-align: center;
 }
 
-.impact-stats-heading {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+.impact-connect-heading {
   font-family: var(--font-display);
   font-size: 6rem;
   line-height: 1.1;
   color: var(--black);
-  margin-bottom: 6rem;
+  margin-bottom: 4rem;
 }
 
-.impact-stats-heading .label {
-  font-size: 1.75rem;
+.impact-connect-text {
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--black);
+  max-width: 90rem;
+  margin: 0 auto 6rem;
 }
 
-.impact-stats {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.impact-connect-text.impact-connect-email {
+  margin: 6rem auto 0;
 }
 
-/* Bold cards with a hard offset shadow, each tilted a little differently */
-.impact-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  padding: 5rem 4rem;
+.impact-connect-text .cta-email {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.4rem;
+}
+
+.impact-connect-text .cta-email {
+  overflow-wrap: anywhere;
+}
+
+.impact-connect-illustration {
+  display: block;
+  width: 18rem;
+  height: 18rem;
+  object-fit: contain;
+  margin: 5rem auto 0;
+}
+
+/* Bold button with a hard offset shadow, like the page's other cards */
+.impact-connect-button {
+  display: inline-block;
+  padding: 2rem 6rem;
   border: 3px solid var(--black);
-  border-radius: 1.5rem;
-  background-color: var(--stat-bg);
-  color: var(--stat-fg);
-  box-shadow: 1.5rem 1.5rem 0 var(--black);
-  transform: rotate(var(--stat-tilt, 0deg));
+  border-radius: 1rem;
+  background-color: var(--blue);
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  box-shadow: 1rem 1rem 0 var(--black);
   transition: transform var(--transition), box-shadow var(--transition);
 }
 
-.impact-stat:hover {
-  transform: rotate(0) translate(-0.5rem, -0.5rem);
-  box-shadow: 2rem 2rem 0 var(--black);
+.impact-connect-button:hover {
+  transform: translate(-0.5rem, -0.5rem);
+  box-shadow: 1.5rem 1.5rem 0 var(--black);
 }
 
-.impact-stat-1 { --stat-bg: var(--blue); --stat-fg: var(--cream); --stat-accent: var(--lake-4); --stat-tilt: -1.5deg; }
-.impact-stat-2 { --stat-bg: var(--green); --stat-fg: var(--cream); --stat-accent: var(--corn-4); --stat-tilt: 1deg; }
-.impact-stat-3 { --stat-bg: var(--orange); --stat-fg: var(--cream); --stat-accent: var(--monarch-4); --stat-tilt: 1.25deg; }
-.impact-stat-4 { --stat-bg: var(--maroon); --stat-fg: var(--cream); --stat-accent: var(--cardinal-4); --stat-tilt: -1deg; }
-
-.impact-stat-number {
-  font-family: var(--font-display);
-  font-size: 8rem;
-  font-weight: 700;
-  line-height: 1;
-  color: var(--stat-accent);
-  padding-bottom: 2rem;
-  border-bottom: 3px dashed currentColor;
-}
-
-.impact-stat-number-pair {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  font-size: 6.5rem;
-}
-
-.impact-stat-text {
-  font-weight: 500;
+.impact-connect-text a:focus-visible,
+.impact-connect-button:focus-visible {
+  outline: 3px solid var(--monarch-1);
+  outline-offset: 3px;
 }
 
 .impact-project .label {
@@ -1995,7 +1990,7 @@ main {
 
 @media (prefers-reduced-motion: reduce) {
   .impact-figure,
-  .impact-stat {
+  .impact-connect-button {
     transition: none;
   }
 }
@@ -2008,7 +2003,7 @@ main {
 
 @media (max-width: 767px) {
   .impact-intro,
-  .impact-stats-section,
+  .impact-connect-section,
   .impact-project {
     padding: 8rem 0;
   }
@@ -2067,11 +2062,6 @@ main {
     padding: 0.75rem 1.5rem;
   }
 
-  .impact-stat {
-    padding: 4rem 3.5rem;
-    box-shadow: 1rem 1rem 0 var(--black);
-  }
-
   .impact-more-card {
     padding: 3.5rem;
   }
@@ -2084,26 +2074,17 @@ main {
 
 @media (min-width: 768px) {
   .impact-intro .container,
-  .impact-stats-section .container,
+  .impact-connect-section .container,
   .impact-project .container {
     max-width: calc(180rem * 8 / 12);
   }
 
-  .impact-stats {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6rem;
-  }
-
-  .impact-stats-heading {
+  .impact-connect-heading {
     font-size: 8rem;
   }
 
-  .impact-stat-number {
-    font-size: 9rem;
-  }
-
-  .impact-stat-number-pair {
-    font-size: 7rem;
+  .impact-connect-text {
+    font-size: 4rem;
   }
 
   .impact-more-card {
