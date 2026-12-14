@@ -35,10 +35,18 @@ noindex: true
     <div class="container">
       <h2 class="label">2026</h2>
       <p class="lead">Here's what we've worked on with Illinois public agencies this year, and what's changed for the people they serve.</p>
+      <nav class="impact-toc" aria-label="On this page">
+        <p class="label">JUMP TO</p>
+        <ul>
+          <li><a href="#labor"><span class="impact-toc-title">Labor</span> <span class="impact-toc-desc">Making workers’ rights easier to understand</span></a></li>
+          <li><a href="#housing"><span class="impact-toc-title">Housing</span> <span class="impact-toc-desc">Making affordable housing faster to build</span></a></li>
+          <li><a href="#building-the-field"><span class="impact-toc-title">Building the field</span> <span class="impact-toc-desc">Making civic tech stronger across Illinois</span></a></li>
+        </ul>
+      </nav>
     </div>
   </section>
 
-  <section class="impact-project">
+  <section class="impact-project" id="labor">
     <div class="container">
       <p class="label impact-partner">IN PARTNERSHIP WITH: ILLINOIS DEPARTMENT OF LABOR</p>
       <h2>Improving an Illinois Department’s Digital Front Door</h2>
@@ -95,7 +103,7 @@ noindex: true
     </div>
   </section>
 
-  <section class="impact-project impact-project-alt">
+  <section class="impact-project impact-project-alt" id="housing">
     <div class="container">
       <p class="label impact-partner">IN PARTNERSHIP WITH: CITY OF CHICAGO – CUT THE TAPE INITIATIVE, DEPARTMENT OF TECHNOLOGY &amp; INNOVATION, DEPARTMENT OF HOUSING</p>
       <h2>Speeding Affordable Housing Development</h2>
@@ -148,9 +156,8 @@ noindex: true
     </div>
   </section>
 
-  <section class="impact-project impact-more">
+  <section class="impact-project impact-more" id="building-the-field">
     <div class="container">
-      <p class="label">AND MORE</p>
       <h2>Building the Field</h2>
 
       <div class="impact-body">

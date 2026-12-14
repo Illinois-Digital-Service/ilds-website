@@ -1420,6 +1420,67 @@ main {
   text-align: center;
 }
 
+.impact-toc {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.impact-intro .impact-toc .label {
+  margin-bottom: 1.5rem;
+}
+
+.impact-toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 4rem;
+  padding: 0;
+}
+
+.impact-toc ul {
+  align-items: flex-start;
+}
+
+.impact-toc li {
+  flex: 1 1 24rem;
+  max-width: 34rem;
+}
+
+.impact-toc a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: var(--green);
+}
+
+.impact-toc-title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 0.25rem;
+  text-underline-offset: 0.5rem;
+}
+
+.impact-toc-desc {
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--black);
+}
+
+.impact-toc a:hover .impact-toc-title,
+.impact-toc a:focus-visible .impact-toc-title {
+  text-decoration-thickness: 0.5rem;
+}
+
+/* Keep anchored section tops clear of the fixed header (+ preview banner) */
+#labor,
+#housing,
+#building-the-field {
+  scroll-margin-top: 13rem;
+}
+
 .impact-stats-section {
   position: relative;
   background-color: var(--yellow-1);
