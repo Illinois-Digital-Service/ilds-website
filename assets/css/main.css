@@ -1433,12 +1433,9 @@ main {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: flex-start;
   gap: 1.5rem 4rem;
   padding: 0;
-}
-
-.impact-toc ul {
-  align-items: flex-start;
 }
 
 .impact-toc li {
@@ -2010,6 +2007,16 @@ main {
 
   .impact-intro .lead {
     font-size: 2.75rem;
+  }
+
+  .impact-toc ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .impact-toc li {
+    flex: none;
   }
 
   .impact-project .label.impact-partner {
