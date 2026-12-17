@@ -1,8 +1,7 @@
 ---
 layout: default
 title: 2026 Impact Report | Illinois Digital Service
-permalink: /preview-impact/
-noindex: true
+permalink: /impact/
 ---
 
 <section class="impact-gate" id="impact-gate">
@@ -24,7 +23,7 @@ noindex: true
 <div id="impact-content" hidden>
 <div class="page-impact">
   {% include page-heading.html
-    title="DRAFT: 2026 Impact Report"
+    title="2026 Impact Report"
     show_logo=true
     bg_image="/assets/images/background_images/prairie.jpg"
     bg_position="center"
