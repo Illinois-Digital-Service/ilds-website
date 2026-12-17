@@ -183,6 +183,18 @@ permalink: /impact/
 
       <div class="impact-more-cards">
         <div class="impact-more-card">
+          <img src="{{ '/assets/images/illustrations/violet.png' | relative_url }}" alt="" class="impact-more-illustration">
+          <div class="impact-more-content">
+            <h3>Shared best practices</h3>
+            <p>with government staff and leaders at the state, county, and city levels on technology and design topics like:</p>
+            <ul class="plain-list">
+              <li>mobile-first development</li>
+              <li>user-centered data strategy</li>
+              <li>setting up innovation teams</li>
+            </ul>
+          </div>
+        </div>
+        <div class="impact-more-card">
           <img src="{{ '/assets/images/illustrations/corn.png' | relative_url }}" alt="" class="impact-more-illustration">
           <div class="impact-more-content">
             <h3>Piloted a civic tech apprenticeship program</h3>
@@ -196,18 +208,6 @@ permalink: /impact/
             <h3>Published seven posts on our Illinotes blog</h3>
             <p>on topics ranging from <a href="https://illinoisdigitalservice.substack.com/p/three-things-to-know-about-hiring" target="_blank" rel="noopener">government technology hiring</a>,
               <span class="impact-more-line">to how we <a href="https://illinoisdigitalservice.substack.com/p/building-and-announcing-the-illinois" target="_blank" rel="noopener">built and launched our own website</a>.</span></p>
-          </div>
-        </div>
-        <div class="impact-more-card">
-          <img src="{{ '/assets/images/illustrations/violet.png' | relative_url }}" alt="" class="impact-more-illustration">
-          <div class="impact-more-content">
-            <h3>Shared best practices</h3>
-            <p>with government staff and leaders at the state, county, and city levels on technology and design topics like:</p>
-            <ul class="plain-list">
-              <li>mobile-first development</li>
-              <li>user-centered data strategy</li>
-              <li>setting up innovation teams</li>
-            </ul>
           </div>
         </div>
       </div>
