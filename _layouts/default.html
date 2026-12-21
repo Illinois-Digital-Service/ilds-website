@@ -15,8 +15,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}</title>
+  {%- if page.description %}
+  <meta name="description" content="{{ page.description | strip | escape }}">
+  {%- endif %}
+  <!-- Link previews (Open Graph / Twitter cards), set via page front matter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Illinois Digital Service">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {%- if page.description %}
+  <meta property="og:description" content="{{ page.description | strip | escape }}">
+  {%- endif %}
+  {%- if page.image %}
+  <meta property="og:image" content="{{ page.image | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {%- if page.image_alt %}
+  <meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if page.image_alt %}
+  <meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+  {%- endif %}
+  {%- endif %}
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
-  {% if jekyll.environment == "preview" %}
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  {% if jekyll.environment == "preview" or page.noindex %}
   <meta name="robots" content="noindex, nofollow">
   {% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -76,8 +76,8 @@ title: Illinois Digital Service
 </section>
 
 {% include cta-section.html
-  heading="Our projects"
-  heading_url="/projects/"
+  heading="Our impact"
+  heading_url="/impact/"
   bg_color="var(--orange)"
   text_color="var(--cream)"
   link_color="var(--cream)"
