@@ -4,23 +4,6 @@ title: 2026 Impact Report | Illinois Digital Service
 permalink: /impact/
 ---
 
-<section class="impact-gate" id="impact-gate">
-  <div class="container">
-    <p class="label">DRAFT PREVIEW</p>
-    <h1>2026 Impact</h1>
-    <p>This page is a draft for review and feedback. Enter the password to view it.</p>
-    <form id="impact-gate-form">
-      <label for="impact-gate-password">Password</label>
-      <div class="impact-gate-row">
-        <input type="password" id="impact-gate-password" autocomplete="current-password" required>
-        <button type="submit">View draft</button>
-      </div>
-      <p class="impact-gate-error" id="impact-gate-error" role="alert"></p>
-    </form>
-  </div>
-</section>
-
-<div id="impact-content" hidden>
 <div class="page-impact">
   {% include page-heading.html
     title="2026 Impact Report"
@@ -242,43 +225,3 @@ permalink: /impact/
   link_color="var(--cream)"
   overlay=true
 %}
-</div>
-
-<script>
-  // Lightweight client-side gate for the draft. Not real security: the content is still in the page source.
-  (function () {
-    const PASSWORD_HASH = 'e95666cc1c3310e3e200e1f55330453e7640973237a181cc9ca330bfcd259585';
-    const STORAGE_KEY = 'impact-draft-unlocked';
-    const gate = document.getElementById('impact-gate');
-    const content = document.getElementById('impact-content');
-    const form = document.getElementById('impact-gate-form');
-    const input = document.getElementById('impact-gate-password');
-    const error = document.getElementById('impact-gate-error');
-
-    function unlock() {
-      gate.hidden = true;
-      content.hidden = false;
-    }
-
-    async function sha256(text) {
-      const buffer = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
-      return Array.from(new Uint8Array(buffer)).map(b => b.toString(16).padStart(2, '0')).join('');
-    }
-
-    try {
-      if (sessionStorage.getItem(STORAGE_KEY) === 'true') unlock();
-    } catch (e) {}
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      if (await sha256(input.value.trim()) === PASSWORD_HASH) {
-        try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) {}
-        unlock();
-        window.scrollTo(0, 0);
-      } else {
-        error.textContent = 'That password is not right. Try again.';
-        input.select();
-      }
-    });
-  })();
-</script>
