@@ -77,14 +77,14 @@ image_alt: "Aerial view of the Kankakee River with the text: Illinois Digital Se
         <figure class="impact-figure">
           <picture>
             <source media="(max-width: 767px)" srcset="{{ '/assets/images/impact-2026/idol-homepage-before-mobile.jpg' | relative_url }}">
-            <img src="{{ '/assets/images/impact-2026/idol-homepage-before.jpg' | relative_url }}" alt="The old Department of Labor homepage: a large agency seal, the heading &quot;Welcome to the Illinois Department of Labor,&quot; and a paragraph describing the department's size, responsibilities, and office locations." loading="lazy">
+            <img src="{{ '/assets/images/impact-2026/idol-homepage-before.jpg' | relative_url }}" width="1600" height="1207" alt="The old Department of Labor homepage: a large agency seal, the heading &quot;Welcome to the Illinois Department of Labor,&quot; and a paragraph describing the department's size, responsibilities, and office locations." loading="lazy">
           </picture>
           <figcaption>Before</figcaption>
         </figure>
         <figure class="impact-figure">
           <picture>
             <source media="(max-width: 767px)" srcset="{{ '/assets/images/impact-2026/idol-homepage-after-mobile.jpg' | relative_url }}">
-            <img src="{{ '/assets/images/impact-2026/idol-homepage-after.jpg' | relative_url }}" alt="The new Department of Labor homepage: a one-sentence summary, &quot;We protect workers' wages, help employers follow the law, and ensure everyone understands their rights at work,&quot; followed by a &quot;How can we help you?&quot; section with separate lists of links for workers and for employers." loading="lazy">
+            <img src="{{ '/assets/images/impact-2026/idol-homepage-after.jpg' | relative_url }}" width="1600" height="1132" alt="The new Department of Labor homepage: a one-sentence summary, &quot;We protect workers' wages, help employers follow the law, and ensure everyone understands their rights at work,&quot; followed by a &quot;How can we help you?&quot; section with separate lists of links for workers and for employers." loading="lazy">
           </picture>
           <figcaption>Now</figcaption>
         </figure>
@@ -134,11 +134,11 @@ image_alt: "Aerial view of the Kankakee River with the text: Illinois Digital Se
 
       <div class="impact-figures">
         <figure class="impact-figure is-portrait">
-          <img src="{{ '/assets/images/impact-2026/housing-journey-stickies.jpg' | relative_url }}" alt="Sticky notes on a large sheet of paper, mapping the City departments and reviews involved in building affordable housing." loading="lazy">
+          <img src="{{ '/assets/images/impact-2026/housing-journey-stickies.jpg' | relative_url }}" width="831" height="715" alt="Sticky notes on a large sheet of paper, mapping the City departments and reviews involved in building affordable housing." loading="lazy">
           <figcaption>Lots of sticky notes as we mapped the cross-departmental service journey</figcaption>
         </figure>
         <figure class="impact-figure">
-          <img src="{{ '/assets/images/impact-2026/housing-tracker-wireframe.jpg' | relative_url }}" alt="A low-fidelity wireframe of the housing tracker: a map of Chicago with affordable housing properties marked, and a status panel showing how many days a sample project has spent in each review stage." loading="lazy">
+          <img src="{{ '/assets/images/impact-2026/housing-tracker-wireframe.jpg' | relative_url }}" width="1400" height="1136" alt="A low-fidelity wireframe of the housing tracker: a map of Chicago with affordable housing properties marked, and a status panel showing how many days a sample project has spent in each review stage." loading="lazy">
           <figcaption>Using lo-fi wireframes to get feedback on ideas and designs</figcaption>
         </figure>
       </div>

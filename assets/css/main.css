@@ -1724,6 +1724,7 @@ main {
 
 .impact-figure img {
   width: 100%;
+  height: auto;
   border: 3px solid var(--blue);
   border-radius: 1.5rem;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
