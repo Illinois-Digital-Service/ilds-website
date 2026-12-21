@@ -2,6 +2,12 @@
 layout: default
 title: 2026 Impact Report | Illinois Digital Service
 permalink: /impact/
+description: >-
+  What Illinois Digital Service worked on in 2026: making workplace rights
+  easier to understand, making affordable housing faster to build, and
+  investing in the next generation.
+image: /assets/images/social/impact-2026.jpg
+image_alt: "Aerial view of the Kankakee River with the text: Illinois Digital Service, 2026 Impact Report. Labor, Housing, Building the Field."
 ---
 
 <div class="page-impact">
