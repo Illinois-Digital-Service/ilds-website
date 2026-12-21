@@ -29,7 +29,7 @@ image_alt: "Aerial view of the Kankakee River with the text: Illinois Digital Se
         <ul>
           <li><a href="#labor"><span class="impact-toc-title">Labor</span> <span class="impact-toc-desc">Making workplace rights easier to understand</span></a></li>
           <li><a href="#housing"><span class="impact-toc-title">Housing</span> <span class="impact-toc-desc">Making affordable housing faster to build</span></a></li>
-          <li><a href="#building-the-field"><span class="impact-toc-title">Building the field</span> <span class="impact-toc-desc">Investing in the next generation</span></a></li>
+          <li><a href="#building-the-field"><span class="impact-toc-title">Building the field</span> <span class="impact-toc-desc">Sharing ideas &amp; investing in the next generation</span></a></li>
         </ul>
       </nav>
     </div>
